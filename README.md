@@ -37,4 +37,4 @@ Du behöver [Python 3.14](https://www.python.org/downloads/) och [VS Code](https
 
 4. Öppna `Last_Airline_Supervised.ipynb`, välj **Select Kernel → Python Environments → .venv** och klicka på **Run All**.
 
-Vissa celler (korsvalidering och forward selection) kan ta några minuter.
+Vissa celler (korsvalidering och forward selection) kan ta några minuter..
