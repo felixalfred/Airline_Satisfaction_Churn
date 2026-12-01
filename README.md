@@ -1,32 +1,40 @@
-# Vad gör flygpassagerare nöjda?
- 
-Grupparbete i Statistisk programmering och maskininlärning. Vi analyserar ca 130 000 enkätsvar från flygpassagerare för att ta reda på vilka delar av resan som betyder mest för om en passagerare blir nöjd. Vi använder logistisk regression och Random Forest.
- 
-## Resultat i korthet
-- Random Forest gissar rätt på 94 % av passagerarna, jämfört med 57 % om man alltid gissar "inte nöjd".
-- Online boarding är viktigast för nöjdheten, följt av wifi, underhållning ombord och benutrymme.
- 
-## Data
-Datasetet kommer från Kaggle:
-https://www.kaggle.com/datasets/arseniyshutko/binary-aviation-satisfaction-129k/data
- 
-Ladda ner filen, döp den till `Airline_data_raw.csv` och lägg den i samma mapp som notebooken.
- 
-## Kör projektet
-1. Installera paketen:
-   `pip install -r requirements.txt`
-2. Öppna notebooken `Last_Airline_Supervised.ipynb` i Jupyter eller VS Code.
-3. Kör alla celler (Restart & Run All).
- 
+# Airline Satisfaction
+
+Vilka faktorer gör flygpassagerare nöjda eller missnöjda? Vi jämför logistisk regression och Random Forest.
+
+**Författare:** Jiyan Berg, Felix Håkansson, Peter Andersson och Eddie Mellström  
+**Kurs:** Statistisk programmering och maskininlärning
+
 ## Innehåll
+
 | Fil | Beskrivning |
 |---|---|
-| `Last_Airline_Supervised.ipynb` | Notebook med EDA, statistiska tester, modeller och slutsatser |
-| `requirements.txt` | Paket som behövs för att köra notebooken |
-| `README.md` | Den här filen |
- 
-## Gruppmedlemmar
-- Jiyan
-- Felix
-- Peter
-- Eddie
+| `Last_Airline_Supervised.ipynb` | Analysen och modellerna |
+| `Airline_data_raw.csv` | Rådata |
+| `requirements.txt` | Python-paket med versioner |
+
+## Kör projektet
+
+Du behöver [Python 3.14](https://www.python.org/downloads/) och [VS Code](https://code.visualstudio.com/) med tilläggen **Python** och **Jupyter**.
+
+1. Hämta projektet: klicka på **Code → Download ZIP** och packa upp (eller använd `git clone`).
+2. Öppna mappen i VS Code och öppna en terminal (**Terminal → New Terminal**).
+3. Skapa en virtuell miljö och installera paketen.
+
+   Windows:
+
+   ```
+   py -3.14 -m venv .venv
+   .venv\Scripts\python -m pip install -r requirements.txt
+   ```
+
+   macOS/Linux:
+
+   ```
+   python3.14 -m venv .venv
+   .venv/bin/python -m pip install -r requirements.txt
+   ```
+
+4. Öppna `Last_Airline_Supervised.ipynb`, välj **Select Kernel → Python Environments → .venv** och klicka på **Run All**.
+
+Vissa celler (korsvalidering och forward selection) kan ta några minuter.
